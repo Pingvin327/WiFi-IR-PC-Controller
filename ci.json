@@ -1,0 +1,7 @@
+{
+  "requires": [
+    "CONFIG_SOC_USB_OTG_SUPPORTED=y",
+    "CONFIG_SOC_WIFI_SUPPORTED=y",
+    "CONFIG_ESP_WIFI_REMOTE_ENABLED=y"
+  ]
+}
